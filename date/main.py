@@ -126,51 +126,115 @@ import json, csv
 
 
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([3, 6, 9, 12, 15])
+# arr = np.array([3, 6, 9, 12, 15])
 
-print("Массив:", arr)
-print("dtype:", arr.dtype)
-print("shape:", arr.shape)
-print("ndim:", arr.ndim)
-print("size:", arr.size)
-
-
-arr2 = np.array([1, 2, 3, 4, 5])
-
-print("Сумма:", arr2)
-print("dtype:" , arr2.dtype)
-
-zeros = np.zeros((4, 3))
-ones = np.ones((4, 3))
-fives = np.full((4, 3), 5)
-
-print("Нули:\n", zeros)
-print("Единицы:\n", ones)
-print("Пятёрки:\n", fives)
-
-print("Количество элементов:", zeros.size)
-
-arr_range = np.arange(0, 20, 2)
-arr_linspace = np.linspace(0, 20 ,6)
-
-print("arange:", arr_range)
-print("linspace:", arr_linspace)
-
-np.random.seed(42)
-
-grades = np.random.randint(1, 11, 12)
-
-print("оценки:", grades)
-print("Минимум:", grades.min())
-print("Максимум:", grades.max())
-
-arr3 =np.array([10, 20, 30, 40 ,50 , 60, 70])
-print("Первый:", arr3[0])
-print("Последний:", arr3[-1])
-print("Со 2 по 5:", arr3[1:5])
-print("Каждый второй:", arr3[::2])
-print("Последние три:", arr3[-3:])
+# print("Массив:", arr)
+# print("dtype:", arr.dtype)
+# print("shape:", arr.shape)
+# print("ndim:", arr.ndim)
+# print("size:", arr.size)
 
 
+# arr2 = np.array([1, 2, 3, 4, 5])
+
+# print("Сумма:", arr2)
+# print("dtype:" , arr2.dtype)
+
+# zeros = np.zeros((4, 3))
+# ones = np.ones((4, 3))
+# fives = np.full((4, 3), 5)
+
+# print("Нули:\n", zeros)
+# print("Единицы:\n", ones)
+# print("Пятёрки:\n", fives)
+
+# print("Количество элементов:", zeros.size)
+
+# arr_range = np.arange(0, 20, 2)
+# arr_linspace = np.linspace(0, 20 ,6)
+
+# print("arange:", arr_range)
+# print("linspace:", arr_linspace)
+
+# np.random.seed(42)
+
+# grades = np.random.randint(1, 11, 12)
+
+# print("оценки:", grades)
+# print("Минимум:", grades.min())
+# print("Максимум:", grades.max())
+
+# arr3 =np.array([10, 20, 30, 40 ,50 , 60, 70])
+# print("Первый:", arr3[0])
+# print("Последний:", arr3[-1])
+# print("Со 2 по 5:", arr3[1:5])
+# print("Каждый второй:", arr3[::2])
+# print("Последние три:", arr3[-3:])
+
+
+
+# 1
+
+numbers = [3, 8, 45, 37, 34, 11, 23,]
+sum_even = 0
+
+for num  in numbers:
+    if num % 2 == 0:
+        sum_even += num
+
+print("Сумма чётных чисел:", sum_even)
+
+# 2
+
+products = {
+    "яблоко": 120,
+    "банан": 90,
+    "апельсин": 150,
+    "груша": 110
+}
+
+max_product = max(products, key=products.get)
+
+print("Самый дорогой товар:", max_product)
+print("Цена:", products[max_product])
+
+
+# 3
+
+grades =  [8, 10, 12, 9, 15, 7, 10, 11]
+count = 0
+
+for grade in grades:
+    if grade >= 10:
+        count += 1
+
+print("Количество оценок >= 10:", count)
+
+# 4
+
+student = {
+    "имя": "Али",
+    "возраст": "19",
+    "Академия": "Шаг",
+    "Средний_балл": "10"
+}
+
+print("имя", student["имя"])
+print("возраст", student["возраст"])
+print("Академия", student["Академия"])
+print("Средний балл", student["Средний балл"])
+
+# 5 
+
+answers = []
+
+for i in range(5):
+    answer = input("Введите число: ")
+    answers.append(int(answers))
+
+print("Список ответов:", answers)
+print("Максимум:", max(answers))
+print("Минимум:", min(answers))
+print("Среднее:", sum(answers) / len(answers))
